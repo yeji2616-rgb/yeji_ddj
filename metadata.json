@@ -1,0 +1,6 @@
+{
+  "name": "두더지 잡기 아케이드",
+  "description": "따뜻한 잔디밭과 나무 판자 테마의 30초 두더지 잡기 아케이드 게임입니다. 최고 점수와 TOP 3 랭킹을 브라우저에 저장합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
